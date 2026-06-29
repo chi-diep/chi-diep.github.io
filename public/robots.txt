@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://chi-diep.github.io/sitemap.xml
